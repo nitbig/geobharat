@@ -25,7 +25,7 @@ const Highway = () => {
         {/* Top Stats / CBR Info */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
           <div className="glass-light p-6 rounded-2xl border-l-4 border-l-olive-500">
-            <h4 className="text-sm font-semibold uppercase tracking-widest text-slate-400 mb-2">High CBR (>10%)</h4>
+            <h4 className="text-sm font-semibold uppercase tracking-widest text-slate-400 mb-2">High CBR (&gt;10%)</h4>
             <p className="text-2xl font-display font-bold text-cream mb-1">Excellent Subgrade</p>
             <p className="text-sm text-slate-300">Requires thinner pavement layers. E.g., Compacted Laterite, Gravelly Red Soil.</p>
           </div>
