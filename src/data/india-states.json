@@ -1,1 +1,10 @@
-404: Not Found
+[
+  {
+    "name": "Jharkhand",
+    "soil": "Red Soil"
+  },
+  {
+    "name": "Maharashtra",
+    "soil": "Black Cotton Soil"
+  }
+]
